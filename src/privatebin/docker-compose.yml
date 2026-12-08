@@ -1,0 +1,53 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: privatebin/nginx-fpm-alpine:2.1.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The image declares /srv/data as a volume: it is the only
+      # persistent state (all pastes, stored encrypted, live there).
+      # It is a subdirectory of the single TOS data folder, so
+      # nothing outside it is touched. /srv/cfg (CONFIG_PATH) is
+      # intentionally NOT mounted: the image ships no conf.php and
+      # the upstream defaults apply (no auth, filesystem store in
+      # /srv/data, discussion disabled). An empty data folder is
+      # safe: PrivateBin creates what it needs on first paste.
+      - /Volume1/DockerAppData/__APP_ID__/data:/srv/data
+    # Web UI only (nginx listens on 8080 inside the container).
+    # No other port is published (the single-port policy, same as
+    # the other apps).
+    ports:
+      - "18112:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image runs as its own built-in user
+    # (65534:82, nobody) and the entrypoint performs no privilege
+    # drop or chown (same reasoning as Adminer #28 / Etherpad #31).
+    # Deliberately NOT overridden to 0:0 (unlike Prometheus #26):
+    # the php-fpm pool sets no user/group, so workers run as the
+    # master user, and the nginx workers run as that same user —
+    # which is what lets nginx connect to the php-fpm unix socket
+    # (root-owned 0660 under 0:0 would lock the nobody workers
+    # out). The open question this leaves is whether the TOS data
+    # folder is writable by uid 65534 on a real NAS; it is recorded
+    # as an open question in the research file, not silently assumed.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The image is
+      # Alpine-based and ships wget (verified live; no curl,
+      # python3 or bash), so the probe is a wget GET of the app
+      # index (GET / answers 200 with the PrivateBin page, no
+      # login required). start_period is 60s; nginx waits for the
+      # php-fpm socket before serving, so first response takes a
+      # few seconds after start.
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18112
+    protocol: http

@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the PrivateBin TOS 7 Docker application.
+# File name MUST be: privatebin.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin 是为 TerraMaster NAS 打造的极简开源在线剪贴板。粘贴内容在上传前已在浏览器中加密，服务器只保存密文——只有持有粘贴链接（含密钥）的人才能读取。粘贴可设置过期时间或阅后即焚。基于 PrivateBin 官方 Docker 镜像打包（Zlib License；捆绑库分别采用 GPLv2、BSD-3-Clause 和 MIT 许可证，见 LICENSE 文件）。默认无需账号和密码：能访问该应用的人都可以创建粘贴，持有链接的人可以读取对应粘贴，因此请仅在本地网络中使用。粘贴保存在 TOS 数据文件夹中，重启后仍保留。网页界面为本地网络专用的纯 HTTP。"
+
+[zh-hk]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin 是為 TerraMaster NAS 打造的極簡開源線上剪貼簿。貼上內容在上傳前已在瀏覽器中加密，伺服器只保存密文——只有持有貼上連結（含金鑰）的人才能讀取。貼上可設定過期時間或閱後即焚。基於 PrivateBin 官方 Docker 映像打包（Zlib License；綑綁程式庫分別採用 GPLv2、BSD-3-Clause 和 MIT 授權，見 LICENSE 檔案）。預設無需帳號和密碼：能存取該應用的人都可以建立貼上，持有連結的人可以讀取對應貼上，因此請僅在本地網路中使用。貼上儲存在 TOS 資料資料夾中，重新啟動後仍保留。網頁介面為本地網路專用的純 HTTP。"
+
+[en-us]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin is a minimalist, open-source online pastebin for your TerraMaster NAS. Pastes are encrypted in your browser before upload, so the server only ever stores ciphertext — only someone with the paste link (and its key) can read it. Pastes can expire after a chosen time or burn after reading. Packaged from the official PrivateBin Docker image (Zlib License; bundled libraries under GPLv2, BSD-3-Clause and MIT — see the LICENSE file). No account or password is needed by default: anyone who can reach the app can create pastes, and anyone with a paste link can read that paste, so keep it on your local network. Pastes live in the TOS data folder and survive restarts. The web UI is plain HTTP for your local network only."
+
+[ko-kr]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin은 TerraMaster NAS를 위한 미니멀한 오픈소스 온라인 페이스트빈입니다. 붙여넣기는 업로드 전에 브라우저에서 암호화되므로 서버에는 암호문만 저장됩니다. 붙여넣기 링크(와 키)를 가진 사람만 읽을 수 있습니다. 붙여넣기는 지정한 시간이 지나면 만료되거나 읽은 뒤 소멸되도록 설정할 수 있습니다. 공식 PrivateBin Docker 이미지(Zlib License, 번들 라이브러리는 GPLv2, BSD-3-Clause, MIT — LICENSE 파일 참조)를 기반으로 패키징되었습니다. 기본적으로 계정이나 비밀번호가 필요 없습니다. 앱에 접근할 수 있는 사람은 누구나 붙여넣기를 만들 수 있고, 링크를 가진 사람은 해당 붙여넣기를 읽을 수 있으므로 로컬 네트워크에서만 사용하세요. 붙여넣기는 TOS 데이터 폴더에 저장되며 다시 시작해도 유지됩니다. 웹 UI는 로컬 네트워크 전용 일반 HTTP입니다."
+
+[ja-jp]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin は TerraMaster NAS 向けのミニマルなオープンソースのオンラインペーストビンです。ペーストはアップロード前にブラウザで暗号化されるため、サーバには暗号文しか保存されません。読めるのはペーストのリンク（と鍵）を持つ人だけです。ペーストは指定時間で期限切れにしたり、読んだら消える設定にしたりできます。公式 PrivateBin Docker イメージ（Zlib License。バンドルライブラリは GPLv2、BSD-3-Clause、MIT — LICENSE ファイル参照）を基にパッケージ化しました。既定ではアカウントもパスワードも不要です。アプリに到達できる人は誰でもペーストを作成でき、リンクを持つ人はそのペーストを読めるため、ローカルネットワーク内でのみ使ってください。ペーストは TOS データフォルダに保存され、再起動後も残ります。Web UI はローカルネットワーク専用の平文 HTTP です。"
+
+[de-de]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin ist ein minimalistisches Open-Source-Pastebin für Ihr TerraMaster NAS. Pastes werden vor dem Hochladen in Ihrem Browser verschlüsselt, sodass der Server nur Chiffretext speichert — nur wer den Paste-Link (mit Schlüssel) besitzt, kann ihn lesen. Pastes können nach einer gewählten Zeit ablaufen oder nach dem Lesen verbrennen. Paketiert aus dem offiziellen PrivateBin-Docker-Image (Zlib-Lizenz; gebündelte Bibliotheken unter GPLv2, BSD-3-Clause und MIT — siehe LICENSE-Datei). Standardmäßig ist kein Konto und kein Passwort nötig: Wer die App erreichen kann, kann Pastes erstellen, und wer einen Paste-Link besitzt, kann den Paste lesen — nutzen Sie die App daher nur in Ihrem lokalen Netzwerk. Pastes liegen im TOS-Datenordner und überleben Neustarts. Die Weboberfläche ist reines HTTP nur für Ihr lokales Netzwerk."
+
+[fr-fr]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin est un pastebin en ligne minimaliste et open source pour votre NAS TerraMaster. Les pastes sont chiffrées dans votre navigateur avant l'envoi, si bien que le serveur ne stocke que du texte chiffré — seule une personne possédant le lien du paste (et sa clé) peut le lire. Les pastes peuvent expirer après un délai choisi ou s'autodétruire après lecture. Package créé à partir de l'image Docker officielle PrivateBin (licence Zlib ; bibliothèques incluses sous GPLv2, BSD-3-Clause et MIT — voir le fichier LICENSE). Aucun compte ni mot de passe n'est requis par défaut : toute personne pouvant atteindre l'application peut créer des pastes, et toute personne possédant un lien peut lire le paste correspondant — gardez-la donc sur votre réseau local. Les pastes sont conservées dans le dossier de données TOS et survivent aux redémarrages. L'interface web est en HTTP simple, réservée à votre réseau local."
+
+[it-it]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin è un pastebin online minimalista e open source per il tuo NAS TerraMaster. I paste vengono cifrati nel browser prima del caricamento, quindi il server conserva solo testo cifrato — solo chi possiede il link del paste (con la sua chiave) può leggerlo. I paste possono scadere dopo un tempo scelto o autodistruggersi dopo la lettura. Pacchetto basato sull'immagine Docker ufficiale di PrivateBin (licenza Zlib; librerie incluse sotto GPLv2, BSD-3-Clause e MIT — vedi il file LICENSE). Per impostazione predefinita non servono account né password: chiunque possa raggiungere l'app può creare paste, e chiunque abbia il link può leggere quel paste — tienila quindi solo sulla tua rete locale. I paste restano nella cartella dati TOS e sopravvivono ai riavvii. L'interfaccia web è in semplice HTTP, solo per la rete locale."
+
+[es-es]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin es un pastebin en línea minimalista y de código abierto para tu NAS TerraMaster. Los pastes se cifran en tu navegador antes de subirlos, así que el servidor solo guarda texto cifrado: solo quien tenga el enlace del paste (y su clave) puede leerlo. Los pastes pueden caducar tras un tiempo elegido o destruirse tras la lectura. Empaquetado desde la imagen Docker oficial de PrivateBin (licencia Zlib; bibliotecas incluidas bajo GPLv2, BSD-3-Clause y MIT — consulta el archivo LICENSE). No se necesita cuenta ni contraseña por defecto: cualquiera que pueda llegar a la app puede crear pastes, y cualquiera con un enlace puede leer ese paste, así que mantenla en tu red local. Los pastes viven en la carpeta de datos de TOS y sobreviven a los reinicios. La interfaz web es HTTP sin cifrar, solo para tu red local."
+
+[hu-hu]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "A PrivateBin minimalista, nyílt forráskódú online pastebin a TerraMaster NAS-hoz. A beillesztések feltöltés előtt a böngészőben titkosítódnak, így a szerver csak titkosított szöveget tárol — csak az olvashatja el, akinél a beillesztés linkje (és kulcsa) van. A beillesztések megadott idő után lejárhatnak, vagy olvasás után megsemmisülhetnek. A hivatalos PrivateBin Docker-kép (Zlib licenc; a mellékelt könyvtárak GPLv2, BSD-3-Clause és MIT licenc alatt — lásd a LICENSE fájlt) alapján csomagolva. Alapértelmezés szerint nincs szükség fiókra vagy jelszóra: aki eléri az alkalmazást, létrehozhat beillesztéseket, és aki rendelkezik egy linkkel, elolvashatja azt a beillesztést — ezért csak a helyi hálózaton használja. A beillesztések a TOS adatmappában élnek, és újraindítást is túlélnek. A webes felület sima HTTP, csak a helyi hálózatra."
+
+[pl-pl]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin to minimalistyczny, otwartoźródłowy pastebin online dla Twojego NAS-a TerraMaster. Wklejki są szyfrowane w przeglądarce przed wysłaniem, więc serwer przechowuje wyłącznie zaszyfrowany tekst — przeczytać go może tylko osoba posiadająca link do wklejki (wraz z kluczem). Wklejki mogą wygasać po wybranym czasie lub ulec zniszczeniu po odczytaniu. Spakietowane z oficjalnego obrazu Docker PrivateBin (licencja Zlib; dołączone biblioteki na licencjach GPLv2, BSD-3-Clause i MIT — patrz plik LICENSE). Domyślnie nie potrzeba konta ani hasła: każdy, kto może dotrzeć do aplikacji, może tworzyć wklejki, a każdy posiadający link może przeczytać daną wklejkę — trzymaj ją więc tylko w sieci lokalnej. Wklejki znajdują się w folderze danych TOS i przetrwają ponowne uruchomienia. Interfejs webowy to zwykłe HTTP, tylko dla sieci lokalnej."
+
+[tr-tr]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin, TerraMaster NAS'ınız için minimalist, açık kaynaklı bir çevrimiçi pastebin'dir. Yapıştırmalar yüklenmeden önce tarayıcınızda şifrelenir, bu nedenle sunucu yalnızca şifreli metin saklar — onu yalnızca yapıştırma bağlantısına (ve anahtarına) sahip olan kişi okuyabilir. Yapıştırmalar seçilen bir sürenin ardından sona erebilir veya okunduktan sonra kendini yok edebilir. Resmî PrivateBin Docker görüntüsünden (Zlib Lisansı; birlikte gelen kitaplıklar GPLv2, BSD-3-Clause ve MIT altında — LICENSE dosyasına bakın) paketlenmiştir. Varsayılan olarak hesap veya parola gerekmez: uygulamaya ulaşabilen herkes yapıştırma oluşturabilir ve bağlantıya sahip olan herkes o yapıştırmayı okuyabilir, bu nedenle onu yalnızca yerel ağınızda tutun. Yapıştırmalar TOS veri klasöründe yaşar ve yeniden başlatmalardan sağ çıkar. Web arayüzü yalnızca yerel ağınız için düz HTTP'dir."
+
+[ru-ru]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin — минималистичный pastebin с открытым исходным кодом для вашего NAS TerraMaster. Вставки шифруются в браузере перед отправкой, поэтому сервер хранит только шифротекст — прочитать вставку может лишь тот, у кого есть ссылка на неё (и её ключ). Вставки могут истекать через выбранное время или самоуничтожаться после прочтения. Собрано из официального Docker-образа PrivateBin (лицензия Zlib; включённые библиотеки — под GPLv2, BSD-3-Clause и MIT, см. файл LICENSE). По умолчанию не нужны ни учётная запись, ни пароль: любой, кто может достучаться до приложения, может создавать вставки, а любой, у кого есть ссылка, может прочитать эту вставку — поэтому держите приложение только в локальной сети. Вставки живут в папке данных TOS и переживают перезапуски. Веб-интерфейс — обычный HTTP только для локальной сети."
+
+[pt-pt]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "O PrivateBin é um pastebin online minimalista e de código aberto para o seu NAS TerraMaster. Os pastes são cifrados no navegador antes do envio, por isso o servidor só guarda texto cifrado — só quem tiver o link do paste (e a sua chave) o pode ler. Os pastes podem expirar após um tempo escolhido ou autodestruir-se após a leitura. Empacotado a partir da imagem Docker oficial do PrivateBin (Licença Zlib; bibliotecas incluídas sob GPLv2, BSD-3-Clause e MIT — ver o ficheiro LICENSE). Por predefinição, não é preciso conta nem palavra-passe: quem conseguir alcançar a aplicação pode criar pastes, e quem tiver um link pode ler esse paste — por isso, mantenha-a apenas na sua rede local. Os pastes ficam na pasta de dados do TOS e sobrevivem a reinícios. A interface web é HTTP simples, apenas para a sua rede local."
+
+[cs-cz]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin je minimalistický open-source online pastebin pro váš NAS TerraMaster. Vložené texty se před odesláním šifrují v prohlížeči, takže server ukládá pouze šifrovaný text — přečíst jej může jen ten, kdo má odkaz na vložení (a jeho klíč). Vložení mohou po zvolené době vypršet nebo se po přečtení sama zničit. Zabaleno z oficiálního Docker obrazu PrivateBin (licence Zlib; přibalené knihovny pod GPLv2, BSD-3-Clause a MIT — viz soubor LICENSE). Ve výchozím nastavení není potřeba účet ani heslo: kdokoli, kdo se k aplikaci dostane, může vytvářet vložení, a kdokoli s odkazem může dané vložení přečíst — používejte ji proto pouze v místní síti. Vložení žijí ve složce dat TOS a přežijí restarty. Webové rozhraní je prosté HTTP pouze pro místní síť."
+
+[da-dk]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin er en minimalistisk open source-pastebin online til din TerraMaster NAS. Pastes krypteres i din browser før upload, så serveren kun gemmer krypteret tekst — kun den, der har paste-linket (og dets nøgle), kan læse det. Pastes kan udløbe efter et valgt tidsrum eller brænde op efter læsning. Pakket fra det officielle PrivateBin Docker-image (Zlib-licens; medfølgende biblioteker under GPLv2, BSD-3-Clause og MIT — se filen LICENSE). Som standard kræves ingen konto eller adgangskode: Enhver, der kan nå app'en, kan oprette pastes, og enhver med et link kan læse det pågældende paste — hold den derfor kun på dit lokale netværk. Pastes ligger i TOS-datamappen og overlever genstarter. Webgrænsefladen er almindelig HTTP kun til dit lokale netværk."
+
+[nl-nl]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin is een minimalistische, opensource online pastebin voor uw TerraMaster NAS. Pastes worden in uw browser versleuteld vóór het uploaden, zodat de server alleen versleutelde tekst opslaat — alleen wie de paste-link (met sleutel) heeft, kan hem lezen. Pastes kunnen na een gekozen tijd verlopen of na het lezen worden vernietigd. Verpakt vanuit de officiële PrivateBin Docker-image (Zlib-licentie; meegeleverde bibliotheken onder GPLv2, BSD-3-Clause en MIT — zie het bestand LICENSE). Standaard is geen account of wachtwoord nodig: iedereen die de app kan bereiken, kan pastes maken, en iedereen met een link kan die paste lezen — houd de app dus alleen op uw lokale netwerk. Pastes leven in de TOS-datamap en overleven herstarts. De webinterface is gewone HTTP, alleen voor uw lokale netwerk."
+
+[nb-no]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin er en minimalistisk pastebin på nett med åpen kildekode for din TerraMaster NAS. Innliminger krypteres i nettleseren før opplasting, så serveren lagrer bare kryptert tekst — bare den som har innlimingslenken (og nøkkelen) kan lese den. Innliminger kan utløpe etter en valgt tid eller brenne opp etter lesing. Pakket fra det offisielle PrivateBin Docker-imaget (Zlib-lisens; medfølgende biblioteker under GPLv2, BSD-3-Clause og MIT — se filen LICENSE). Som standard trengs ingen konto eller passord: Alle som kan nå appen kan opprette innliminger, og alle med en lenke kan lese den innlimingen — hold den derfor kun på ditt lokale nettverk. Innliminger ligger i TOS-datamappen og overlever omstarter. Webgrensesnittet er ren HTTP kun for ditt lokale nettverk."
+
+[sv-se]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin är en minimalistisk pastebin online med öppen källkod för din TerraMaster NAS. Inklistringar krypteras i din webbläsare före uppladdning, så servern lagrar bara krypterad text — endast den som har inklistringens länk (och nyckel) kan läsa den. Inklistringar kan upphöra efter en vald tid eller brännas efter läsning. Paketerat från den officiella PrivateBin Docker-avbildningen (Zlib-licens; medföljande bibliotek under GPLv2, BSD-3-Clause och MIT — se filen LICENSE). Som standard behövs inget konto eller lösenord: Alla som kan nå appen kan skapa inklistringar, och alla med en länk kan läsa den inklistringen — håll den därför endast på ditt lokala nätverk. Inklistringar ligger i TOS-datamappen och överlever omstarter. Webbgränssnittet är vanlig HTTP endast för ditt lokala nätverk."
+
+[el-gr]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "Το PrivateBin είναι ένα μινιμαλιστικό pastebin ανοιχτού κώδικα για το TerraMaster NAS σας. Οι επικολλήσεις κρυπτογραφούνται στο πρόγραμμα περιήγησής σας πριν από τη μεταφόρτωση, οπότε ο διακομιστής αποθηκεύει μόνο κρυπτογραφημένο κείμενο — μόνο όποιος έχει τον σύνδεσμο της επικόλλησης (και το κλειδί του) μπορεί να τον διαβάσει. Οι επικολλήσεις μπορούν να λήξουν μετά από επιλεγμένο χρόνο ή να αυτοκαταστραφούν μετά την ανάγνωση. Συσκευασμένο από την επίσημη εικόνα Docker του PrivateBin (άδεια Zlib· οι συνοδευτικές βιβλιοθήκες υπό GPLv2, BSD-3-Clause και MIT — βλ. το αρχείο LICENSE). Από προεπιλογή δεν απαιτείται λογαριασμός ή κωδικός: όποιος μπορεί να φτάσει στην εφαρμογή μπορεί να δημιουργεί επικολλήσεις και όποιος έχει έναν σύνδεσμο μπορεί να διαβάσει την επικόλληση — κρατήστε την λοιπόν μόνο στο τοπικό σας δίκτυο. Οι επικολλήσεις ζουν στον φάκελο δεδομένων TOS και επιβιώνουν από επανεκκινήσεις. Η διεπαφή ιστού είναι απλό HTTP μόνο για το τοπικό σας δίκτυο."
+
+[ro-ro]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin este un pastebin online minimalist, cu sursă deschisă, pentru NAS-ul dumneavoastră TerraMaster. Lipirile sunt criptate în browser înainte de încărcare, astfel încât serverul stochează doar text cifrat — numai cel care are linkul lipirii (și cheia acesteia) o poate citi. Lipirile pot expira după un timp ales sau se pot autodistruge după citire. Împachetat din imaginea Docker oficială PrivateBin (Licența Zlib; bibliotecile incluse sub GPLv2, BSD-3-Clause și MIT — vezi fișierul LICENSE). În mod implicit nu este nevoie de cont sau parolă: oricine poate ajunge la aplicație poate crea lipiri, iar oricine are un link poate citi acea lipire — țineți-o deci numai în rețeaua locală. Lipirile se află în dosarul de date TOS și supraviețuiesc repornirilor. Interfața web este HTTP simplu, doar pentru rețeaua locală."
+
+[th-th]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin เป็นเพสต์บินออนไลน์แบบมินิมอล โอเพนซอร์ส สำหรับ TerraMaster NAS ของคุณ ข้อความที่วางจะถูกเข้ารหัสในเบราว์เซอร์ก่อนอัปโหลด ดังนั้นเซิร์ฟเวอร์จะเก็บเฉพาะข้อความที่เข้ารหัสแล้ว — มีเพียงผู้ที่มีลิงก์ของเพสต์ (และคีย์) เท่านั้นที่อ่านได้ เพสต์สามารถหมดอายุหลังจากเวลาที่เลือก หรือทำลายตัวเองหลังการอ่าน บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ PrivateBin (สัญญาอนุญาต Zlib ไลบรารีที่รวมมาด้วยอยู่ภายใต้ GPLv2, BSD-3-Clause และ MIT — ดูไฟล์ LICENSE) โดยค่าเริ่มต้นไม่ต้องใช้บัญชีหรือรหัสผ่าน: ใครก็ตามที่เข้าถึงแอปได้สามารถสร้างเพสต์ได้ และใครก็ตามที่มีลิงก์สามารถอ่านเพสต์นั้นได้ ดังนั้นโปรดใช้เฉพาะในเครือข่ายท้องถิ่นของคุณ เพสต์จะอยู่ในโฟลเดอร์ข้อมูล TOS และคงอยู่หลังการรีสตาร์ต เว็บ UI เป็น HTTP ธรรมดาสำหรับเครือข่ายท้องถิ่นเท่านั้น"
+
+[vi-vn]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin là một pastebin trực tuyến tối giản, mã nguồn mở cho NAS TerraMaster của bạn. Các đoạn dán được mã hóa trong trình duyệt trước khi tải lên, vì vậy máy chủ chỉ lưu trữ văn bản đã mã hóa — chỉ người có liên kết của đoạn dán (và khóa của nó) mới đọc được. Các đoạn dán có thể hết hạn sau một khoảng thời gian đã chọn hoặc tự hủy sau khi đọc. Được đóng gói từ image Docker chính thức của PrivateBin (Giấy phép Zlib; các thư viện đi kèm theo GPLv2, BSD-3-Clause và MIT — xem tệp LICENSE). Theo mặc định, không cần tài khoản hay mật khẩu: bất kỳ ai truy cập được ứng dụng đều có thể tạo đoạn dán, và bất kỳ ai có liên kết đều có thể đọc đoạn dán đó, vì vậy hãy chỉ dùng nó trong mạng nội bộ của bạn. Các đoạn dán nằm trong thư mục dữ liệu TOS và tồn tại sau khi khởi động lại. Giao diện web là HTTP thuần túy, chỉ dùng cho mạng nội bộ của bạn."
+
+[id-id]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin adalah pastebin online minimalis dan sumber terbuka untuk NAS TerraMaster Anda. Tempelan dienkripsi di browser Anda sebelum diunggah, sehingga server hanya menyimpan teks terenkripsi — hanya orang yang memiliki tautan tempelan (beserta kuncinya) yang dapat membacanya. Tempelan dapat kedaluwarsa setelah waktu yang dipilih atau hancur sendiri setelah dibaca. Dikemas dari image Docker resmi PrivateBin (Lisensi Zlib; pustaka yang disertakan di bawah GPLv2, BSD-3-Clause, dan MIT — lihat berkas LICENSE). Secara bawaan tidak diperlukan akun atau kata sandi: siapa pun yang dapat menjangkau aplikasi dapat membuat tempelan, dan siapa pun yang memiliki tautan dapat membaca tempelan tersebut, jadi gunakan hanya di jaringan lokal Anda. Tempelan berada di folder data TOS dan tetap ada setelah dimulai ulang. UI web adalah HTTP biasa, hanya untuk jaringan lokal Anda."
+
+[ar-sa]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin هو موقع لصق نصوص بسيط ومفتوح المصدر عبر الإنترنت لجهاز TerraMaster NAS الخاص بك. يتم تشفير عمليات اللصق في متصفحك قبل التحميل، لذلك لا يخزّن الخادم سوى نص مشفّر — ولا يستطيع قراءته إلا من لديه رابط اللصق (ومفتاحه). ويمكن أن تنتهي صلاحية عمليات اللصق بعد مدة تختارها أو أن تُدمَّر ذاتيًا بعد قراءتها. تم تجميعه من صورة Docker الرسمية لـ PrivateBin (رخصة Zlib؛ والمكتبات المضمّنة بموجب GPLv2 وBSD-3-Clause وMIT — انظر ملف LICENSE). ولا حاجة لحساب أو كلمة مرور افتراضيًا: فكل من يستطيع الوصول إلى التطبيق يستطيع إنشاء عمليات لصق، وكل من لديه رابط يستطيع قراءة ذلك اللصق، لذا أبقِه على شبكتك المحلية فقط. وتبقى عمليات اللصق في مجلد بيانات TOS وتستمر بعد إعادة التشغيل. وواجهة الويب هي HTTP عادي لشبكتك المحلية فقط."
+
+[he-il]
+name = "PrivateBin"
+auth = "fe2131-art"
+descript = "PrivateBin הוא pastebin מקוון מינימליסטי בקוד פתוח עבור ה-NAS TerraMaster שלך. הדבקות מוצפנות בדפדפן שלך לפני ההעלאה, כך שהשרת שומר רק טקסט מוצפן — רק מי שיש לו את הקישור להדבקה (ואת המפתח שלה) יכול לקרוא אותה. הדבקות יכולות לפוג לאחר זמן נבחר או להשמיד את עצמן לאחר הקריאה. נארז מתמונת ה-Docker הרשמית של PrivateBin (רישיון Zlib; הספריות המצורפות תחת GPLv2, BSD-3-Clause ו-MIT — ראה את קובץ LICENSE). כברירת מחדל אין צורך בחשבון או בסיסמה: כל מי שיכול להגיע לאפליקציה יכול ליצור הדבקות, וכל מי שיש לו קישור יכול לקרוא את ההדבקה — לכן השתמש בה רק ברשת המקומית שלך. ההדבקות נשמרות בתיקיית הנתונים של TOS ושורדות הפעלות מחדש. ממשק האינטרנט הוא HTTP רגיל, לרשת המקומית שלך בלבד."
