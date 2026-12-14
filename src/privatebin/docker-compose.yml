@@ -4,16 +4,18 @@ services:
   __APP_ID__:
     image: privatebin/nginx-fpm-alpine:2.1.1
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 65534:82.
+    user: "65534:82"
     restart: unless-stopped
+    # The image declares /srv/data as a volume: it is the only
+    # persistent state (all pastes, stored encrypted, live there).
+    # It is a subdirectory of the single TOS data folder, so
+    # nothing outside it is touched. /srv/cfg (CONFIG_PATH) is
+    # intentionally NOT mounted: the image ships no conf.php and
+    # the upstream defaults apply (no auth, filesystem store in
+    # /srv/data, discussion disabled). An empty data folder is
+    # safe: PrivateBin creates what it needs on first paste.
     volumes:
-      # The image declares /srv/data as a volume: it is the only
-      # persistent state (all pastes, stored encrypted, live there).
-      # It is a subdirectory of the single TOS data folder, so
-      # nothing outside it is touched. /srv/cfg (CONFIG_PATH) is
-      # intentionally NOT mounted: the image ships no conf.php and
-      # the upstream defaults apply (no auth, filesystem store in
-      # /srv/data, discussion disabled). An empty data folder is
-      # safe: PrivateBin creates what it needs on first paste.
       - /Volume1/DockerAppData/__APP_ID__/data:/srv/data
     # Web UI only (nginx listens on 8080 inside the container).
     # No other port is published (the single-port policy, same as
@@ -22,7 +24,7 @@ services:
       - "18112:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image runs as its own built-in user
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image runs as its own built-in user
     # (65534:82, nobody) and the entrypoint performs no privilege
     # drop or chown (same reasoning as Adminer #28 / Etherpad #31).
     # Deliberately NOT overridden to 0:0 (unlike Prometheus #26):
